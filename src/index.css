@@ -658,3 +658,353 @@ code {
   grid-template-columns: repeat(4, 1fr);
   gap: 30px;
 }
+
+/* auth-modal */
+
+.auth-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+}
+
+.auth-modal-content {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  
+  position: relative;
+  text-align: center;
+}
+
+.auth-modal-close-button {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  
+  background: none;
+  border: none;
+  cursor: pointer;
+  
+  font-size: 28px;
+  color: #8D2210;
+  line-height: 1;
+}
+
+.auth-modal-close-button:hover {
+  color: #CA9F14;
+}
+
+.auth-modal-title {
+  color: #CA9F14;
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-weight: 500;
+  font-size: 24px;
+}
+
+.auth-modal-label {
+  display: block;
+  text-align: left;
+  color: #CA9F14;
+  margin-bottom: 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.auth-modal-phone-container {
+  display: flex;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.auth-modal-phone-prefix {
+  padding: 10px 12px;
+  background-color: #f7f7f7;
+  color: #555555;
+  border-right: 1px solid #cccccc;
+  font-size: 16px;
+}
+
+.auth-modal-phone-input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  font-size: 16px;
+  outline: none;
+}
+
+.auth-modal-login-button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background-color: #CA9F14;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth-modal-login-button:hover {
+  background-color: #b38f2a;
+  text-decoration: underline;
+}
+
+.auth-modal-register-link {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  
+  color: #CA9F14;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.auth-modal-register-link:hover {
+  color: #CA9F14;
+  text-decoration: underline;
+}
+
+.auth-modal-tos-container {
+  display: flex;
+  align-items: flex-start;
+  text-align: left;
+  margin-top: 20px;
+  gap: 10px;
+  color: #CA9F14;
+}
+
+.auth-modal-tos-container input[type="checkbox"] {
+  margin-top: 3px;
+  flex-shrink: 0;
+  accent-color: #CA9F14;
+  color: #CA9F14;
+}
+
+.auth-modal-tos-label {
+  font-size: 14px;
+  color: #CA9F14;
+  line-height: 1.4;
+}
+
+/* city-modal */
+
+.city-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 1000;
+}
+
+.city-modal-content {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 550px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  
+  position: relative;
+  text-align: center;
+}
+
+.city-modal-close-button {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  
+  background: none;
+  border: none;
+  cursor: pointer;
+  
+  font-size: 28px;
+  color: #8D2210;
+  line-height: 1;
+}
+
+.city-modal-close-button:hover {
+  color: #CA9F14;
+}
+
+.city-modal-title {
+  color: #CA9F14;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-weight: 500;
+  font-size: 32px;
+}
+
+.city-modal-description {
+  color: #666666;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.city-modal-major-cities {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.city-modal-city-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  
+  color: #CA9F14;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.city-modal-city-button:hover {
+  text-decoration: underline;
+}
+
+.city-modal-search-label {
+  display: block;
+  text-align: left;
+  color: #666666;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.city-modal-search-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 15px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.city-modal-search-input:focus {
+  outline: 1px solid #CA9F14;
+}
+
+/* phone-popover */
+
+.phone-popover-container {
+  position: relative;
+}
+
+.phone-popover {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: 15px;
+  
+  background-color: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  
+  display: flex;
+  gap: 40px;
+  padding: 25px 30px;
+  
+  width: max-content;
+  z-index: 100;
+}
+
+.phone-popover::before {
+  content: '';
+  position: absolute;
+  top: -10px;
+  right: 25px;
+
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-bottom: 10px solid white;
+}
+
+.phone-popover-close-button {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+
+  background: none;
+  border: none;
+  cursor: pointer;
+  
+  font-size: 24px;
+  color: #8D2210;
+}
+
+.phone-popover-close-button:hover {
+  color: #CA9F14;
+}
+
+.phone-popover-title {
+  color: #CA9F14;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+  margin-bottom: 5px;
+  text-align: left;
+}
+
+.phone-popover-icon {
+  width: 32px;
+  height: 32px;
+}
+
+.phone-popover-text {
+  color: #8D2210;
+  font-size: 16px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.phone-popover-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.phone-popover-section-content {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.phone-popover-details {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+.phone-popover-text[href] {
+  text-decoration: none;
+}
+.phone-popover-text[href]:hover {
+  text-decoration: underline;
+}

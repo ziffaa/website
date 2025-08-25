@@ -1,7 +1,7 @@
-import { Heart, ShoppingBag, User} from 'lucide-react';
+import { Heart, ShoppingBag, User } from 'lucide-react';
 
-function Header(){
-    return(
+function Header({ onOpenLoginModal }) {
+    return (
        <div className="header">
            <div className='header-content'>
                 <div className='header-logo-text'>
@@ -14,7 +14,7 @@ function Header(){
                     <button className='header-button'>
                         <ShoppingBag className='header-icon' size={20}/> 
                     </button>
-                    <button className='header-button'>
+                    <button className='header-button' onClick={onOpenLoginModal}>
                         <User className='header-icon' size={20}/>
                         <span style={{paddingLeft: 10}} >Кабінет</span>
                     </button>
@@ -24,4 +24,4 @@ function Header(){
     )
 }
 
-export default Header
+export default Header;
